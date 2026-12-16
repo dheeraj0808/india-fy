@@ -7,19 +7,54 @@
   "types": "./index.d.ts",
   "exports": {
     ".": {
-      "import": { "types": "./index.d.mts", "default": "./index.mjs" },
-      "require": { "types": "./index.d.ts", "default": "./index.js" }
+      "import": {
+        "types": "./index.d.mts",
+        "default": "./index.mjs"
+      },
+      "require": {
+        "types": "./index.d.ts",
+        "default": "./index.js"
+      }
     },
     "./package.json": "./package.json"
   },
-  "files": ["index.js", "index.mjs", "index.d.ts", "index.d.mts"],
+  "files": [
+    "index.js",
+    "index.mjs",
+    "index.d.ts",
+    "index.d.mts"
+  ],
   "sideEffects": false,
   "scripts": {
     "test": "node --test",
     "prepublishOnly": "npm test"
   },
-  "engines": { "node": ">=18" },
-  "keywords": ["india", "indian", "financial-year", "fiscal-year", "fy", "assessment-year", "tax-year", "quarter", "gst", "income-tax", "accounting", "invoice", "ist"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "india",
+    "indian",
+    "financial-year",
+    "fiscal-year",
+    "fy",
+    "assessment-year",
+    "tax-year",
+    "quarter",
+    "gst",
+    "income-tax",
+    "accounting",
+    "invoice",
+    "ist"
+  ],
   "author": "dheeraj08",
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dheeraj0808/india-fy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dheeraj0808/india-fy/issues"
+  },
+  "homepage": "https://github.com/dheeraj0808/india-fy#readme"
 }
