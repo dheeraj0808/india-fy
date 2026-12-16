@@ -1,0 +1,25 @@
+{
+  "name": "india-fy",
+  "version": "1.0.0",
+  "description": "Indian financial year utilities: FY, quarters, assessment year, tax year and IST-safe date ranges. Zero dependencies.",
+  "main": "./index.js",
+  "module": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "import": { "types": "./index.d.mts", "default": "./index.mjs" },
+      "require": { "types": "./index.d.ts", "default": "./index.js" }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": ["index.js", "index.mjs", "index.d.ts", "index.d.mts"],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "npm test"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["india", "indian", "financial-year", "fiscal-year", "fy", "assessment-year", "tax-year", "quarter", "gst", "income-tax", "accounting", "invoice", "ist"],
+  "author": "dheeraj08",
+  "license": "MIT"
+}
