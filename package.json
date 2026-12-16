@@ -1,6 +1,6 @@
 {
   "name": "india-fy",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Indian financial year utilities: FY, quarters, assessment year, tax year and IST-safe date ranges. Zero dependencies.",
   "main": "./index.js",
   "module": "./index.mjs",
@@ -47,7 +47,7 @@
     "invoice",
     "ist"
   ],
-  "author": "dheeraj08",
+  "author": "Dheeraj Singh (https://github.com/dheeraj0808)",
   "license": "MIT",
   "repository": {
     "type": "git",

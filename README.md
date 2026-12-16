@@ -60,6 +60,10 @@ await prisma.invoice.findMany({ where: { createdAt: { gte, lt } } });
 
 `fy` can be a start year (`2026`), a label, or a financial year object. Accepted labels include `2026-27`, `2026-2027`, `FY 2026-27`, `FY26-27` and `2026/27`. A single year means the year in which it ends, so `FY27` is 2026-27.
 
+## Author
+
+Developed and maintained by [Dheeraj Singh](https://github.com/dheeraj0808).
+
 ## License
 
 MIT
